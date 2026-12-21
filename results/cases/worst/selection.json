@@ -1,0 +1,121 @@
+{
+  "checkpoint_epoch": 12,
+  "selection": "worst",
+  "images": [
+    {
+      "image_id": 113541,
+      "file": "worst_0113541.png",
+      "metrics": {
+        "image_id": "113541",
+        "mIoU": "0.06631785480706344",
+        "Dice": "0.09960707269155207",
+        "boundary_F1": "0.09271473369443248",
+        "gt_instances": "3",
+        "pred_instances": "4",
+        "latency_seconds": "0.07199199998285621"
+      },
+      "gt_instances": 3,
+      "pred_instances": 4,
+      "automatic_tags": [
+        "low_semantic_overlap"
+      ],
+      "note": "Tags are screening hints, not a substitute for visual inspection."
+    },
+    {
+      "image_id": 199261,
+      "file": "worst_0199261.png",
+      "metrics": {
+        "image_id": "199261",
+        "mIoU": "0.0",
+        "Dice": "0.0",
+        "boundary_F1": "0.0",
+        "gt_instances": "3",
+        "pred_instances": "0",
+        "latency_seconds": "0.06497960002161562"
+      },
+      "gt_instances": 3,
+      "pred_instances": 0,
+      "automatic_tags": [
+        "all_instances_missed_at_threshold",
+        "low_semantic_overlap"
+      ],
+      "note": "Tags are screening hints, not a substitute for visual inspection."
+    },
+    {
+      "image_id": 204854,
+      "file": "worst_0204854.png",
+      "metrics": {
+        "image_id": "204854",
+        "mIoU": "0.11656567731334087",
+        "Dice": "0.12837914263092412",
+        "boundary_F1": "0.11908718815585798",
+        "gt_instances": "4",
+        "pred_instances": "7",
+        "latency_seconds": "0.08119309996254742"
+      },
+      "gt_instances": 4,
+      "pred_instances": 7,
+      "automatic_tags": [
+        "low_semantic_overlap"
+      ],
+      "note": "Tags are screening hints, not a substitute for visual inspection."
+    },
+    {
+      "image_id": 484646,
+      "file": "worst_0484646.png",
+      "metrics": {
+        "image_id": "484646",
+        "mIoU": "0.0",
+        "Dice": "0.0",
+        "boundary_F1": "0.0",
+        "gt_instances": "2",
+        "pred_instances": "5",
+        "latency_seconds": "0.07734419999178499"
+      },
+      "gt_instances": 2,
+      "pred_instances": 5,
+      "automatic_tags": [
+        "low_semantic_overlap"
+      ],
+      "note": "Tags are screening hints, not a substitute for visual inspection."
+    },
+    {
+      "image_id": 498818,
+      "file": "worst_0498818.png",
+      "metrics": {
+        "image_id": "498818",
+        "mIoU": "0.0857493174844773",
+        "Dice": "0.1198243000769738",
+        "boundary_F1": "0.19440929124152687",
+        "gt_instances": "5",
+        "pred_instances": "5",
+        "latency_seconds": "0.0707834999775514"
+      },
+      "gt_instances": 5,
+      "pred_instances": 5,
+      "automatic_tags": [
+        "low_semantic_overlap"
+      ],
+      "note": "Tags are screening hints, not a substitute for visual inspection."
+    },
+    {
+      "image_id": 1059547,
+      "file": "worst_1059547.png",
+      "metrics": {
+        "image_id": "1059547",
+        "mIoU": "0.10694478303266698",
+        "Dice": "0.12231952250250512",
+        "boundary_F1": "0.0981580581261272",
+        "gt_instances": "5",
+        "pred_instances": "5",
+        "latency_seconds": "0.07746110000880435"
+      },
+      "gt_instances": 5,
+      "pred_instances": 5,
+      "automatic_tags": [
+        "low_semantic_overlap"
+      ],
+      "note": "Tags are screening hints, not a substitute for visual inspection."
+    }
+  ]
+}

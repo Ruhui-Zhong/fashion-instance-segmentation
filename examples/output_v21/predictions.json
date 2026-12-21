@@ -1,0 +1,491 @@
+{
+  "checkpoint": "C:\\Users\\29842\\Desktop\\fashion-instance-v2\\runs\\v21_augmented\\best.pt",
+  "checkpoint_epoch": 12,
+  "device": "cuda",
+  "score_threshold": 0.5,
+  "mask_threshold": 0.5,
+  "mean_inference_seconds": 0.2517313799937256,
+  "images": [
+    {
+      "image": "C:\\Users\\29842\\Desktop\\fashion-detection-demo\\examples\\fashion_1.jpg",
+      "width": 768,
+      "height": 960,
+      "inference_seconds": 0.7549026999622583,
+      "detections": [
+        {
+          "instance": 1,
+          "category_id": 5,
+          "category": "outer",
+          "score": 0.9895939826965332,
+          "box_xyxy": [
+            96.38113403320312,
+            281.4550476074219,
+            671.8156127929688,
+            960.0
+          ],
+          "mask_area_pixels": 137860,
+          "mask_file": "masks\\fashion_1\\01_outer_0.990.png",
+          "mask_rle": {
+            "size": [
+              960,
+              768
+            ],
+            "counts": "ioQ3Q1hl0:I5L4M2N3N2O0O2N101f_OTN]4m1\\KaN\\4a1\\KlN]4U1ZKZO_4h0ZKBa4?ZKGd4;VKKh46TKOj43QK2m4OQK4m4MQK5n4MoJ6o4KPK7o4IoJ9Q5FnJ<R5DlJ>T5AkJa0U5_OiJc0W5\\OgJh0X5XOeJk0[5TO_JS1b5kNSJa1m5_NfIn1Z6QNXI^2h6aMPIh2P7XMiHP3V7oLeHW3\\7gL_H_3a7`L]Hc3c7]LZHf3f7YLXHj3h7ULWHm3j7QLUHQ4k7nKTHT4n7jKPHX4Q8fKmG]4U8`KjGb4X8[KfGh4]8SKaGQ5b8kJ[GY5g8dJUGa5m8[JPGj5Q9TJiFS6Y9jI`F^6a9`IXFh6i9WIoEQ7R:mHhEZ7Y:dHaEc7`:[H\\Ej7e:UHWEo7j:oGUES8k:mGTES8n:kGQEW8P;hGoDY8Q;gGnDZ8R;fGmD[8S;eGlD\\8T;dGjD]8W;cGhD^8Y;aGeDa8[;_GcDb8^;^G`Dd8a;[G\\Dh8d;XGZDi8h;VGSDo8n;PGmCT9U<lFfCX9\\<lF[CV9m<nFdBV9]=lF]BV9S;TFbDh06V9Q;ZFhDc02T9g:iFWE7LR9k:jFXE8Hn8o:lFXDTO@W1T1i8U;mFTDBROn0a1d8Y;mFRDa1b0b7\\;nFPDd1`0_7`;nFnCg1?[7d;nFkCk1=X7h;nFiCo1:S7o;nFeCT27o6T<nFcCY23i6[<PG`Cb2I_6h<oF]C]=d<eBYC[=i<gBTCY=l<TCfBl<\\=j11N3N101N2O0QAXBf=j=ZBVBe=l=V12M3N2M2N3M3L4L3L5L4L4L4L4M3M2M4K:@?B;J03N1001O1O1N2N3L3M4WOi0G8H9C<_Ob0I6K6K4kNV1@`0M2N1O1O1O1O1N2M3L4M3L4L4J7J5J7L4L3N3M3N2M3K5L4L4M3L5K4KUOmJTYOm4mf0aKjXOZ4Tg0SLfXOk3Ug0b1M2N2N3N2O11O1O2M2K5K6J6K5O1N2N2N2M3L4K5iLiWOiN:MWh0X1hWO[Ng0_ORh0U2cWOiMoi0V2n0O1N2O1O1O100O1O1N2N3M3M2M4L3M4K8I7I8I7H8HoZj1OTeUN2M4M2N3M2N2N2O00O100O100O100O1OgNKiTO4Vk04cTOL\\k0;_TOD`k0c0YTO^Oek0_1NM32M4E;]Oc0L4N2N2N2M4L3M3M3M4M2M3N2N3M2N2N2N2O2M2N2K5L403N1N3M3M3N3L5L4M00O2ON2N2N1VO^JUYOc5hf0bJTYO_5kf0cJSYO_5jf0cJUYO^5jf0bJWYO_5ff0cJYYO^5gf0_J[YOb5ef0YJ`YOh5\\g0i0WO1O1N3N1O2N2N2N2N4L4L4L3M3M2N1O10O01N2N2M3N3M3L5L6Ib0_O9F8I8G8^NnEh^OX:Qa0lEk^OZ:o`0jEm^O\\:m`0gEP_O^:l`0dEQ_OZ;Q`0iDl_O\\;o?gDn_O^;m?eDo_O`;m?cDo_Ob;n?`Dl_Og;P`0X1`@VBd>f>L5L3M4K5L5J8I9G8G6K5K4L4K4M4L3L5L3M2O1N2N2N2O1N2N2N100O1O1O10O01O1O10O01O1O0100O1O100O1O2O0O3M2lDjC[4W<_KTDZ4n;aK[DY4f;cKcDX4^;cKiDY4X;dKmDY4T;eKoDZ4Q;cKSE[4n:cKTE]4l:`KXE^4i:`KYE_4h:_K[E`4e:_K\\E`4e:_K]E_4d:_K_E_4b:`K`E^4b:_KbE^4`:`KbE^4`:`KcE]4_:`KeE]4\\:bKgE[4[:cKhEZ4Y:eKiEY4Y:dKkEY4V:fKlEX4U:gKmEX4S:fKQFW4P:hKUFS4l9lKXFP4i9oK\\Fl3e9RL`Fj3a9ULbFh3_9WLdFf3]9YLfFd3\\9ZLfFd3[9[LhFb3[9[LhFc3Y9[LjFb3X9\\LlF`3V9^LnF^3T9`LUGW3m8gL_Gm2b8RMhGd2Z8YMQH^2o7aMZHV2h7hM[HU2f7jM]HS2e7kM]HS2d7lM^HR2c7mM_HR2a7mM`HR2a7mMaHQ2`7nMaHQ2`7oMaHo1`7PNaHP2_7oMcHo1^7QNcHm1^7RNdHm1\\7SNgHi1Z7VNjHf1V7[NmHa1T7^NPI^1Q7bNSIY1m6gNXIU1h6kN\\IP1e6oN_Im0a6TObIh0_6XOcIe0]6[OgIa0Z6_OgI`0X6@kI=V6ClI:T6FnI8S6GoI7Q6HSJ5n5IUJ5l5IXJ4h5K]J2c5LaJ1`5MeJO\\5OhJNX51mJKT53QKIP55UKGl48XKDi4:[KCf4<]KAd4=_KAa4>cK_O^4`0dK_O\\4?fK@Z4`0hK^OY4`0jK^OV4b0kK]OV4b0kK]OV4a0lK]OU4c0mK[OT4c0nK\\OS4c0PLYOR4e0TLVOm3i0WLSOj3k0ZLQOh3n0\\LnNe3P1_LmNb3Q1bLkNa3S1mL_NT3_1WMWNk2f1i<N5K5K4L4J5I8G9GYPQ3"
+          }
+        },
+        {
+          "instance": 2,
+          "category_id": 13,
+          "category": "scarf/tie",
+          "score": 0.940258264541626,
+          "box_xyxy": [
+            322.21319580078125,
+            343.4531555175781,
+            412.8037109375,
+            540.4590454101562
+          ],
+          "mask_area_pixels": 7704,
+          "mask_file": "masks\\fashion_1\\02_scarf_tie_0.940.png",
+          "mask_rle": {
+            "size": [
+              960,
+              768
+            ],
+            "counts": "Qaj91880Jfl0S1B`0F8H6K6G8H7L4L4L4L4L4L3M4mMfL]YOZ3bf0kLXYOX3gf0jLVYOW3jf0kLTYOU3lf0mLRYOR3nf0SMnXOl2Tg0VMiXOi2Zg0ZMbXOe2`g0^M\\XOa2eg0`MYXO`2gg0dMaWOo2ah0V11O3M2N3M2O1N2N3M2O1N2N2O2N1O1N2O2L3N2M4gLcVOk1_i0nMjVOn1Xi0QNiVOm1Yi0RNiVOk1Yi0UNgVOi1\\i0UNeVOi1^i0UNcVOHVOh1Yj0^NbVOHXOg1Xj0aN`VOHXOd1[j0dN]VOIVOb1_j0eN]VO_1gi0aN[VOX1ki0gNSVOZ1ni0fNQVOIUOY1jj0nNPVOHYOe0KImj0I[UOF8R1CXOPk00TUOI0S14iNoj0;kTOKOP1fk0UOZTOL0o0ek0VO[TOK4k0ak0YO\\TOK;ME>0A[k09eTOKf09\\OB[k08dTOKd0<Uk0FXTON??[k0BWTOM30M`0lk0_OWTO0;b0el00M21_OhRO9em0EWY^:"
+          }
+        },
+        {
+          "instance": 3,
+          "category_id": 8,
+          "category": "pants",
+          "score": 0.9004589319229126,
+          "box_xyxy": [
+            241.66525268554688,
+            728.3955688476562,
+            522.136474609375,
+            951.1468505859375
+          ],
+          "mask_area_pixels": 47622,
+          "mask_file": "masks\\fashion_1\\03_pants_0.900.png",
+          "mask_rle": {
+            "size": [
+              960,
+              768
+            ],
+            "counts": "SdS7c0e08Tk0h1A8J3M3UUOSM^j0Y3O3L`0lUORL30eh0^5]O5J4M2N2M101O001O000000001O0001O000000000000000000001O000000001O000000001O000000001O000000001O001O00001O0001O01OO1000000000O0100000000O101O00000O1000000O1000000O1000O10O10000000000010O000000000000001N1000001O0000001O001O001O000O2O000000000O2O0000000O10000010O00001O000000001O00000000000O100000000000000O100000001O0O10O01O1O100O100O100O1000000O10000O2O0O1000O01O100O100O100O100O100O2N100O1O1O1O1000000O1000000000000O1000000O10000O1000000000000000000000O101O001O001N2O001O0O2O1jI^XOl5og0K6H=Db0ZOc0RN_VO_M4OWj0k1g1\\O=K5K5L>_Oo]j7"
+          }
+        },
+        {
+          "instance": 4,
+          "category_id": 2,
+          "category": "belt",
+          "score": 0.8971885442733765,
+          "box_xyxy": [
+            258.26513671875,
+            723.99462890625,
+            477.32611083984375,
+            766.5924072265625
+          ],
+          "mask_area_pixels": 2016,
+          "mask_file": "masks\\fashion_1\\04_belt_0.897.png",
+          "mask_rle": {
+            "size": [
+              960,
+              768
+            ],
+            "counts": "][f71om000002N1O0O2NLXRO2im0201O000001O01O0000001O010O000010O01O010O1O001O000000001O1O00001O0000000000000000000O10000000O100000O010O10O100O10O10O1O10O1O0100000O10O1000O10000001O000000010000001D]RO8fm0O001O01O00001O01O01O01O001O000000001O0001O0001O0000000000001O0000000000000000O1000000000O010O10O1000O1000O10000O100O10O1O10O010O10O01000O1000O1000OO20O10O10O01O10O001O10000N2O10NLXRO4hm0LXRO4gm0120M201N20000O1000O1O010O1000O010O1O001000O0100000O101N100000Voa8"
+          }
+        },
+        {
+          "instance": 5,
+          "category_id": 1,
+          "category": "bag",
+          "score": 0.8639724850654602,
+          "box_xyxy": [
+            88.87312316894531,
+            360.658203125,
+            217.1682586669922,
+            573.9849853515625
+          ],
+          "mask_area_pixels": 14849,
+          "mask_file": "masks\\fashion_1\\05_bag_0.864.png",
+          "mask_rle": {
+            "size": [
+              960,
+              768
+            ],
+            "counts": "Vld2g0Vm05K6G9G8K4L5I7J7J5L3M4M3L3N2N3L3M3M3N2N1N2O1O1O1O1N2N2O1O1O1O1O1O1O1N2O100O100O1O1O1O1O1O100O100O100O1O1O1N2O1O10000O100O1O1O1O1O1O1O100O1O1N2N2N2O1N2M3N2N2N2O1N2N2N2O1O1O1O001O001OO101O1N101O001N2O1O0hLeWOl0\\h0lNRXO3AdN]h0?TXOmN2o1@cNYh06ZYOV1`NaNVh07\\YOX1bN\\NSh06aYO]1aNXNQh04cYO[1hN\\NZj0`1T1K5L4ON30O1O2M3DYSO[Oll0?=H9KneZ`0"
+          }
+        },
+        {
+          "instance": 6,
+          "category_id": 9,
+          "category": "top",
+          "score": 0.6952258944511414,
+          "box_xyxy": [
+            245.62399291992188,
+            317.1190185546875,
+            491.007568359375,
+            779.0048828125
+          ],
+          "mask_area_pixels": 38449,
+          "mask_file": "masks\\fashion_1\\06_top_0.695.png",
+          "mask_rle": {
+            "size": [
+              960,
+              768
+            ],
+            "counts": "ZP\\7=Um0e0ZOd0_O>F:G8G:H6J7I6J6H8F;C<G9L5K4K6C<E<F9D=F:I6L5J5A?K6I6I7@`0K5L4L4N3K5I6H9J5M3M4M2O1]OVEo]Ol:oa0c0N2OfKQ^OeLma0[3^^O\\L_a0e3g^OWLUa0k3o^OSLm`0P4W_OmKg`0T4[_OkKe`0U4[_OkKe`0U4\\_OjKc`0W4^_OhKb`0X4^_OhKa`0Y4`_OfK[`0_4f_O`KP`0ZNi^Oj4X1kLi?_NS_Od4U1cJfNZ1Sa0\\NP_O58f4FUK^14fN]1Ta0PNZ_O:Ok4ETK`1NgNf1ma0QN`^OP5GoJX2l1Qa0c2k_OYM]`0]2j_O^M]`0Y2h_OdMa`0Q2d_OlMh`0e1^_OXNg`0R1l_OlNW`0P1j_OPOZ`0k0h_OTO]`0g0d_OXO_`0d0b_O[Oa`0c0`_O\\Ob`0a0`_O^Ob`0?__OAc`0=^_OBc`0=^_OBd`0;]_OEe`08\\_OHi`02Y_OMk`0OU_O0Pa0KR_O4Qa0HP_O8Ta0Cn^O<Va0_Ok^Oa0Xa0[Oi^Oe0Xa0YOi^Og0Ya0VOh^Oj0Ya0UOg^Ok0Za0SOg^Ol0Wg0000]FBdE>Z:I`E8_:J`E6a:H_E9b:F]E<e:AZE`0Rd01O1O2M2gE[OVGf0i8]OTGd0k8_OSGa0l8CPG>o8FmF;R9IkF8Y8dN[_OY1W84]8fNY_O\\1T8Ob8hNV_O]1U8Le8jNR_O\\1X8Jf8jNR_OV1]81a8hNT_Oo0b89Z8gNV_Ok0d8?U8fNX_Of0f8e0S8cNZ_Od0e8i0Q8bN]_Oa0d8m0o7bN`_O=b8R1m7`NaIa1_6^NbIb1^6_NaIa1_6_NaIa1_6_NaIa1_6_NaIa1_6_NbI`1^6aNaI_1_6aNUCMj1b1Q;aNRC2k1]1S;`NQC6j1[1d?fN\\@Z1c?gN\\@Z1c?gN]@Y1b?hN]@Y1b?hN^@X1a?iN^@X1`?jN_@W1_?kN`@V1n>\\OQAe0m>]OSAc0k>_OUAa0i>AWA?g>CYA=e>E[A:d>H\\A8a>L^A4`>N_A3_>O^A4`>OYA7e>LVA8i>JTA7k>KTA6j>MTA4k>MTA4k>NSA3k>OTA2j>0UA0j>2UAOh>5VAKi>7VAIh>:WAGe>=ZACd>`0ZAAe>b0YA^Of>d0SABm>a0d@K[?m0k_OVOT`0P1d_OTOZ`0S1\\_OQOb`0h1S^OlNma0_1_]OkN_b0[601000O2O1O1O2M4M3M4Lf0ZO7H9H=B:F5L3L4L3M5L5J5K5L6I6J7I3M4M3L4L6K6I8I6J5J6K4L5J7J7I5J6K5K:E9H3L5L5J6J6K5J5K9F:E9G;ChZ]8"
+          }
+        },
+        {
+          "instance": 7,
+          "category_id": 10,
+          "category": "shorts",
+          "score": 0.564232349395752,
+          "box_xyxy": [
+            231.49708557128906,
+            733.9810791015625,
+            504.93353271484375,
+            938.0667724609375
+          ],
+          "mask_area_pixels": 45094,
+          "mask_file": "masks\\fashion_1\\07_shorts_0.564.png",
+          "mask_rle": {
+            "size": [
+              960,
+              768
+            ],
+            "counts": "]iQ7e0Pm0f0WOf0D9_O`0K6J5J5K<E8iUOXLfi0R5oN5K2N2N1O2O000O100000000000001O00000001O000000001O0000000000001O0000001O00001O00001O0000000000000000000000000000000000000000000000000000000000O10000000000O1000000O100000000O1000000O10000001O0000001O00001O0000001O00000000001O00001O0O2O001O1O1O00000000000000O100000000001O000000001O0001O0O1000000O1000000O100O100O100O10000O10000O10000O100O100O100O10000O100O100O100O100O1O1O100O100O100O100O100O100O100O100O1000000O10000O100000000O1000000O100000000001O0000001O0O101O1O1O2N2N3L5L3M;E3L3oJXWOf4Si0M5]KhVOS4ji0WNS2POe0@h0ZOTZl7"
+          }
+        }
+      ]
+    },
+    {
+      "image": "C:\\Users\\29842\\Desktop\\fashion-detection-demo\\examples\\fashion_2.jpg",
+      "width": 768,
+      "height": 512,
+      "inference_seconds": 0.18129869998665527,
+      "detections": [
+        {
+          "instance": 1,
+          "category_id": 12,
+          "category": "headwear",
+          "score": 0.9816205501556396,
+          "box_xyxy": [
+            331.3159484863281,
+            40.680171966552734,
+            414.0500183105469,
+            116.54971313476562
+          ],
+          "mask_area_pixels": 2607,
+          "mask_file": "masks\\fashion_2\\01_headwear_0.982.png",
+          "mask_rle": {
+            "size": [
+              512,
+              768
+            ],
+            "counts": "QR\\54i?3L5M2N2N2O1O1N200O1O1O101N1O2O0O2O001N2O2N2M3N1O2N1O2N001O1O1O1O00001O01O0010O0010O01O01O001O10O01O1O1O11O0000O010012M1OO2N1O2ROkAM\\>EnA8P?M1Mmla5"
+          }
+        },
+        {
+          "instance": 2,
+          "category_id": 5,
+          "category": "outer",
+          "score": 0.974585235118866,
+          "box_xyxy": [
+            256.2662353515625,
+            145.67893981933594,
+            448.1275634765625,
+            450.37506103515625
+          ],
+          "mask_area_pixels": 15440,
+          "mask_file": "masks\\fashion_2\\02_outer_0.975.png",
+          "mask_rle": {
+            "size": [
+              512,
+              768
+            ],
+            "counts": "gkQ47b?9J7I6I7I6A?K4N2N2@ZNdBh1X=b0[OkM[CY2[<k0D<I6J7E:I7K5M3O2M2M3N2L3O10K5O1O11O1jEfJg9[5XFgJf9Y5ZFiJQ1<c6m4\\HhJg0f0k6b4`HdJh0i0h6b4mIZKS6g4oIWKP6i4^JjJb5V5bJeJ^5[5fJbJX5`5jJ^JV5b5jJ^JV5b5jJ^JV5o2lHnNn1SNV5j2^IgN[1_NV56`HP2[1UOo0eNV52lHh1U1_Oi0gNV51eIm0a0:d0hNh6>UIe0c9ROlFc0e<C9Gg_;;n_D4L5K9G6QBlNh<b1fBfNU=_1dBgN4De<i1QCXOl<R2K4M1N2O0O2N1M3N2M3N2O1O13M5K4L2O0O2N1O1O1O1O1O2N1O1O001O1O2N1O1O1O001O001O00001O001N101O001O00O1000O1000000O1O1ROn0G9M3N2N21O1O1O0hKiNhIW1U6nNhIS1V6QOgIo0\\6lNfIV1b:1ZLdNdH^1S7nNiHT1R7UOgHm0V7WOhHj0X7WOfHi0\\7VOcHk0^7UObHj0]7WOcHj0[7XOdHi0Z7WOfHk0Y7UOgHl0Z7POgHQ1^7gNeHZ1^7]NgHd1j:2OO00001N101N2N1O2N1O101M3N2N2N1O2N2M5K8Gjbo4"
+          }
+        },
+        {
+          "instance": 3,
+          "category_id": 1,
+          "category": "bag",
+          "score": 0.9527987837791443,
+          "box_xyxy": [
+            354.15460205078125,
+            234.22850036621094,
+            433.92205810546875,
+            353.0354919433594
+          ],
+          "mask_area_pixels": 5299,
+          "mask_file": "masks\\fashion_2\\03_bag_0.953.png",
+          "mask_rle": {
+            "size": [
+              512,
+              768
+            ],
+            "counts": "kYc5;a?;Cf0^O5L1N3M2O1N200O101N10O01O1O1N2000000001O00O1001O1O1O001O00001O1O00UNYN]Eg1b:\\N\\Ed1d:]N[Ec1e:_NZE`1f:bNXE^1h:eNUE[1j:iNREX1n:jNPEV1P;nNmDQ1S;POlDP1T;QOkDo0U;ROiDo0W;SOgDm0Y;TOfDl0Z;VOdDj0\\;WOcDi0];XObDh0^;\\O^Dd0c;_OYDa0g;@XD`0h;BWD=i;DWD;i;DXD<h;B[D<f;B\\D>d;C[D=e;DZD<f;DZD<g;EXD:m;BRD>P<@PD`0R<]OQDa0R<ZOPDf0U<ROnCn0T=`NUB1O^1l=kNSBT1V>cNlA[1_>K:VOmVW5"
+          }
+        },
+        {
+          "instance": 4,
+          "category_id": 9,
+          "category": "top",
+          "score": 0.9450582265853882,
+          "box_xyxy": [
+            301.1295166015625,
+            126.65741729736328,
+            407.21942138671875,
+            257.30712890625
+          ],
+          "mask_area_pixels": 9199,
+          "mask_file": "masks\\fashion_2\\04_top_0.945.png",
+          "mask_rle": {
+            "size": [
+              512,
+              768
+            ],
+            "counts": "cTh4`1[>=F6K7G<E=C3N2O2M2O0O100O2O0O101O001O0O100000001O0000000001O000000001O00010O001O00001O001O1O1O1O1O1O2N1O1O2O0O00101N1O2O1O0O100O2N2O1N100O1O1O1N2O1O1N2O1N2M2O1O2N1N2O1O2N1N2N2O1N2O1O1M3L3N4N2L5L3M5K4K7GZjd5"
+          }
+        },
+        {
+          "instance": 5,
+          "category_id": 2,
+          "category": "belt",
+          "score": 0.7226312160491943,
+          "box_xyxy": [
+            326.4369201660156,
+            240.15628051757812,
+            379.4588928222656,
+            260.1170349121094
+          ],
+          "mask_area_pixels": 140,
+          "mask_file": "masks\\fashion_2\\05_belt_0.723.png",
+          "mask_rle": {
+            "size": [
+              512,
+              768
+            ],
+            "counts": "agS54l?0000000000001O01O00010O001O0000001O001OP`00P@000P`00P@000000002N00001O0O20O110N1O01O01O1O1O00ShT6"
+          }
+        }
+      ]
+    },
+    {
+      "image": "C:\\Users\\29842\\Desktop\\fashion-detection-demo\\examples\\fashion_3.jpg",
+      "width": 768,
+      "height": 513,
+      "inference_seconds": 0.07234080001944676,
+      "detections": [
+        {
+          "instance": 1,
+          "category_id": 9,
+          "category": "top",
+          "score": 0.9538564085960388,
+          "box_xyxy": [
+            234.62962341308594,
+            216.16224670410156,
+            508.40936279296875,
+            451.7452392578125
+          ],
+          "mask_area_pixels": 36235,
+          "mask_file": "masks\\fashion_3\\01_top_0.954.png",
+          "mask_rle": {
+            "size": [
+              513,
+              768
+            ],
+            "counts": "j`e3=:LI1d=\\2ZO`0F9J:F1O1O000O10001O0010O0N3O000001O00010O0010O1N2N2N2M2O2M3N2N2N2L5J5K6D<_Oa0^Oe0E;^Oab`0ET^_Og0YO<_Oh0@4L4WBoM[=_2L3M3M:F8Gc0]Oc0^O:F6J6I3O1N2N1O2N101N1O1O2N1O1O2N101N1O2O0O2O0O100O10000O1000O010000O100000000000000O101OO100O10000O10000O100000O10000000O10000000001O0000001O000O10000000000000000O2O00000000001N100000000O1000O01O100O01000O10000O10O1000O1000000O100O1O1O1N2N2O1O1N2O1N2M3L4L4M3N2O2N1O1O2N2N2N101N1O2O0O10001O01O0001O0000001O1O1O1O1O1O1O1O001O100O1O2N3N2M2N3N0O2O2L4M6I>Bd0]O<C9H4L3L3N3K5L5JUmQ4"
+          }
+        }
+      ]
+    },
+    {
+      "image": "C:\\Users\\29842\\Desktop\\fashion-detection-demo\\examples\\fashion_4.jpg",
+      "width": 768,
+      "height": 1152,
+      "inference_seconds": 0.11120440001832321,
+      "detections": [
+        {
+          "instance": 1,
+          "category_id": 5,
+          "category": "outer",
+          "score": 0.9626760482788086,
+          "box_xyxy": [
+            166.82504272460938,
+            523.4772338867188,
+            690.2847900390625,
+            1118.421142578125
+          ],
+          "mask_area_pixels": 218162,
+          "mask_file": "masks\\fashion_4\\01_outer_0.963.png",
+          "mask_rle": {
+            "size": [
+              1152,
+              768
+            ],
+            "counts": "Yom51XS1U1YOa0@;J5L4M3M3M1O1N2O1N2O1M3N2M3D<E;M3M3M3N2N2N101N2O1N2N2N2N2M3M3L3M4L4N2M3N2N1O2O1N2O1O0O2O1N2N1O2N2M2N3M3L3M4M3N1O2N1O2O1N101N101N1O00O0O1K4O12N2O1O1O10O10001N110001O1N1O2O1N2M3N1N3K5L4L3M4M3M3O0O2\\UOWHPi0i7mVOgHfh0]7hVOYIPi0j6`VOeI]i0`8N3M3M2N3L3K6G8I8K4M3O2M2O1O2N1O1O1O2N1N2O1N2N3L3L4L4M3M3L5M2O1N2O1O2N1O1O1N2O1O1N2N2N2M3N2M3N2O1N2N2O1O1O1O1O2M2O1O1O2N1O1O2N1O101N100O2O0O2O0O2O0O100O100O2O0O1O100O1O2N1O1O1O1O1O2N1O100O101O0O100O101O0O10000O101N1000000O1000001O0O1000000O10000O101O0O10000000000001O0000001O00001O0O101O00001O000001O00000000000001O00000001O000000000O10000O1000000O100000O0100000000O10000O100O2O000O100O100O10000O101N10000O1000000O100000000O100000000O10000000000O101O0000000O2O000000001N100000001O0000000O100000001O00000000000O100000000000O100O100O1O010O1O1O1O1O1O1O1O1O1N2O1N2O1N2O1N2O1N2O1N2O0O2N2M3M3M3N2M3M3001O1O1O1O001O1O001O001O0000dIW\\ObLhc0\\3f\\OXLZc0g3l\\OTLTc0j3Q]OTLnb0k3U]OSLkb0n3Q]OWLnb0j3m\\OZLRc0g3g\\OaLWc0a3^\\OjL`c0m9N1O1O100O1O1O1O1O10O01O1O0010O001O010O0010O01O010O1O10O0100O1O010O1O001O1O1O001O1O1O001O1O001O1O1O001O1N2N2N3M3M3L5L3M4K4M4L5J4L4M3L3N2M4M2N2M3N2N3M3L4L6K8G;E9F9F9H7I:E<E;F6I7J6K5J7H?B`0^O?B`0YOk0kNk1RM]Pg2"
+          }
+        },
+        {
+          "instance": 2,
+          "category_id": 9,
+          "category": "top",
+          "score": 0.84893399477005,
+          "box_xyxy": [
+            378.8792724609375,
+            332.9215087890625,
+            576.6837158203125,
+            561.6864013671875
+          ],
+          "mask_area_pixels": 19803,
+          "mask_file": "masks\\fashion_4\\02_top_0.849.png",
+          "mask_rle": {
+            "size": [
+              1152,
+              768
+            ],
+            "counts": "dlk?:eS12M4L4K6I5A?K5D<L4K4F;^OhMToN^2\\P1l0_O`L]POc3So0\\LnPO8H`3Vo0`LjPOP4So0`0C>^Oa0H8K6N1N2O001N2O1O001O100000000000000000O100O101O000O2O001O001O1O0O2O001O0000001O000O2O0000001O1O0O2O1O1N101O0O1O2O0O101N101O0O2O1O1N2O001O1N101N101N1O2N2N2N2O1N2N2O1N2M3N3L3N2N2O2L4M4J6K5K4L3M4M3K6I7E:C>H8G:I8Gcbg6"
+          }
+        },
+        {
+          "instance": 3,
+          "category_id": 3,
+          "category": "boots",
+          "score": 0.6907801032066345,
+          "box_xyxy": [
+            548.3582763671875,
+            1052.85498046875,
+            648.4678344726562,
+            1150.478515625
+          ],
+          "mask_area_pixels": 6981,
+          "mask_file": "masks\\fashion_4\\03_boots_0.691.png",
+          "mask_rle": {
+            "size": [
+              1152,
+              768
+            ],
+            "counts": "ekdc02mS12N2K5K5L3M4E:M3M3M3M3K5G_NomNf1QR131000J7N1_Oa0N2L4M3M4O0000000O1000000000000000000000000000000000000000000000000000000000000000000000000000000001O001O001O001O2N1O0O2iMonN]1RQ1aNRoN\\1oP1bNUoN[1mP1cNUoN[1lP1cNYoNY1hP1eN[oNY1gP1cN^oNZ1fQ1M8iNVmNh0[S1EkPW4"
+          }
+        },
+        {
+          "instance": 4,
+          "category_id": 8,
+          "category": "pants",
+          "score": 0.658150315284729,
+          "box_xyxy": [
+            210.2084197998047,
+            1038.99658203125,
+            551.4191284179688,
+            1146.7750244140625
+          ],
+          "mask_area_pixels": 25062,
+          "mask_file": "masks\\fashion_4\\04_pants_0.658.png",
+          "mask_rle": {
+            "size": [
+              1152,
+              768
+            ],
+            "counts": "\\c_72jS1:H4J5N100O2O0O1N2M3M3M3M3M3N3K4N2O1O1N2M3O2M2O1N2O1O1O1O1N2O1O1J6N2O1N2N2O1O1O100O1000000O100000000O100000000000000000000000000001O0000001O00001O0000000000001O000000000000000000000000000000001O000000000000000000001O000000001O000000000001O0000000001O000000000000001O0000000000001O00000000001O000000000000000000001O00000000000000000000000000001O0000000000000000001O00000000001O0000000000000000001O000000000000001O00000000001O000000000000000000001O000000000000000000000000001O0000000000000000001O00000000000000001O00000000001O000000001O00000000001O000000001O000000001O00000000000000001O0000000000001O0000001O0000001O00000000001O00000O2O00001O000000001O00001N100O2O0O2O0O2M2M4M3Id0QOlma7"
+          }
+        },
+        {
+          "instance": 5,
+          "category_id": 4,
+          "category": "footwear",
+          "score": 0.6146540641784668,
+          "box_xyxy": [
+            550.4266357421875,
+            1049.014892578125,
+            649.7315673828125,
+            1144.63916015625
+          ],
+          "mask_area_pixels": 6584,
+          "mask_file": "masks\\fashion_4\\05_footwear_0.615.png",
+          "mask_rle": {
+            "size": [
+              1152,
+              768
+            ],
+            "counts": "cSgc04iS14L3M4J5I7K5M3N2N2L4K5M3M3L4@WNhnNj1UQ1\\NgnNe1TQ1bNjnN^1TQ1eNknN[1RQ1iNmnNW1QQ1kNnnNV1QQ1kNonNU1PQ1mNnnNT1QQ1nNmnNS1RQ1n00000000000000000000000O10000000000O100000000000000O100001O00000000001O0000001O00001O001O1O001O1O1O1O1O1RNfnNT1\\Q1gNknNU1WQ1gNmnNW1TQ1gNQoNU1PQ1iNSoNU1oP1hNToNV1mP1hNWoNU1mQ1M5K6I<BkPW4"
+          }
+        }
+      ]
+    },
+    {
+      "image": "C:\\Users\\29842\\Desktop\\fashion-detection-demo\\examples\\fashion_5.jpg",
+      "width": 768,
+      "height": 432,
+      "inference_seconds": 0.13891029998194426,
+      "detections": [
+        {
+          "instance": 1,
+          "category_id": 12,
+          "category": "headwear",
+          "score": 0.9866226315498352,
+          "box_xyxy": [
+            340.2751770019531,
+            56.106685638427734,
+            447.0716247558594,
+            126.62924194335938
+          ],
+          "mask_area_pixels": 5184,
+          "mask_file": "masks\\fashion_5\\01_headwear_0.987.png",
+          "mask_rle": {
+            "size": [
+              432,
+              768
+            ],
+            "counts": "`\\`43X=:G6L3N2L4J5N3L3L4M3O1O001O00001N1O2O01O01O001O1O10O010000O100O100O100O1000O01000000O100O100000000000000000000000000000001O01O00000010O000001O001O1O001O100O001O010O1O002O0O100O1O3M2O0O3M3M2N2M3K6J4K5N5JnbX4"
+          }
+        },
+        {
+          "instance": 2,
+          "category_id": 11,
+          "category": "skirt",
+          "score": 0.8804377317428589,
+          "box_xyxy": [
+            326.9787292480469,
+            273.3795166015625,
+            608.478515625,
+            427.70977783203125
+          ],
+          "mask_area_pixels": 26168,
+          "mask_file": "masks\\fashion_5\\02_skirt_0.880.png",
+          "mask_rle": {
+            "size": [
+              432,
+              768
+            ],
+            "counts": "]mY4g0b<<F6M3M2M4L3L4M3M3L4M3O1O1O1O100O100O100O10000O100000000000000000000O1000000000000000000001O000000000000001O000000000000000000000000000000O100O1O1O100O1O1O1O1O1N2N2O1N2O1N2O1O1N2M3O1O1O010O100O1O101N1O100O100O1O1N2N2O100O10000O100O100O1O1O1M3M3N2O1O100O1O1N2O1O1O100O1O10000O1O100O100O100O100000000O100000000O10000000000O1000000O1000000000000000000000000000000000000O10000001O00001TNYGmNg8R1[GmNf8HaG`NO233Hc1f8\\OgHlNeNh1d8WOTIh0m6lN^IT1b6^NlIb1V6YNnIf1o8O1O008H2N2N2N1O2N001O1O00001O00000000000000000000000000000000O10000O100O100VMnNUIS1`6POlF2a2o0a6]O\\Ic0\\6POTGi05SOh1U1m6=XGaN]1T1Z7g0\\GQNn0Y1e7b1\\G\\MLU1h8Y30M4M3O1N2K5L3M4M3I7O1N2O1N201N1N2HoEoLT:l2;@b0B=D<DVDkNo;o0<J=AQYX2"
+          }
+        },
+        {
+          "instance": 3,
+          "category_id": 9,
+          "category": "top",
+          "score": 0.8677979707717896,
+          "box_xyxy": [
+            273.41168212890625,
+            125.85734558105469,
+            565.9118041992188,
+            418.55780029296875
+          ],
+          "mask_area_pixels": 41405,
+          "mask_file": "masks\\fashion_5\\03_top_0.868.png",
+          "mask_rle": {
+            "size": [
+              432,
+              768
+            ],
+            "counts": "`\\c32j<P1@<E7J5K4M5J7I`0hF]Md6d3bGeMo7X4E:F6K5K4L4L3M`0_O7I6K2M2O2M3N1O2N1O1O100O1O100O100O100O1O1O1O1O1O1O1O100O100O10O0100O1O001O1O01@ZKVHf4`7iKZHW4^7R1H8M2O2N2N1O2O1O1O1O1O100O1O1O1O1O1O10001N2O1O1O2N1O2M2O1O2N1O3M2M5L3M2N2N1O1N2O100O2N3M2O2M3M101N100N2O1N3N2N1N3N1O1O1N2O1O1O1O1O1O1O001O1O00001N1O2N2N1N3N2N2N2O0O1O100O010O1O10O01O1O000O1O1NXNTMPIk2l6jMeHU2Y7WN]Hi1c7R2000O101O1N1O2M3M3N2O0O200O1O2N1O1O1N2K6J5L4M3N2N3L3N3K4M4M3L4L4N1O2N2O1O0O2O2N1O1N3N1O1O1O1O1O100O2O2M2O1O1N1000001N101N2O0O2O0O100O1O100O101N101O0001O1N101N2O001N1000000000000O01000O10000O010000O1O1O1O100O1O1O1O1O1O100O2N2O1O1N3N001N100O1O1O2M4M3M3L4M3L3L4Lidf2"
+          }
+        }
+      ]
+    }
+  ]
+}

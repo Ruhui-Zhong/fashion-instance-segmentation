@@ -1,0 +1,220 @@
+{
+  "total_images": 1400,
+  "splits": {
+    "train": {
+      "images": 1000,
+      "instances": 5109,
+      "categories": {
+        "1": {
+          "name": "bag",
+          "instances": 393,
+          "images": 391
+        },
+        "2": {
+          "name": "belt",
+          "instances": 265,
+          "images": 264
+        },
+        "3": {
+          "name": "boots",
+          "instances": 268,
+          "images": 136
+        },
+        "4": {
+          "name": "footwear",
+          "instances": 1498,
+          "images": 761
+        },
+        "5": {
+          "name": "outer",
+          "instances": 468,
+          "images": 444
+        },
+        "6": {
+          "name": "dress",
+          "instances": 266,
+          "images": 263
+        },
+        "7": {
+          "name": "sunglasses",
+          "instances": 178,
+          "images": 178
+        },
+        "8": {
+          "name": "pants",
+          "instances": 455,
+          "images": 450
+        },
+        "9": {
+          "name": "top",
+          "instances": 703,
+          "images": 677
+        },
+        "10": {
+          "name": "shorts",
+          "instances": 135,
+          "images": 135
+        },
+        "11": {
+          "name": "skirt",
+          "instances": 262,
+          "images": 262
+        },
+        "12": {
+          "name": "headwear",
+          "instances": 106,
+          "images": 106
+        },
+        "13": {
+          "name": "scarf/tie",
+          "instances": 112,
+          "images": 111
+        }
+      }
+    },
+    "val": {
+      "images": 200,
+      "instances": 1034,
+      "categories": {
+        "1": {
+          "name": "bag",
+          "instances": 79,
+          "images": 77
+        },
+        "2": {
+          "name": "belt",
+          "instances": 54,
+          "images": 54
+        },
+        "3": {
+          "name": "boots",
+          "instances": 40,
+          "images": 20
+        },
+        "4": {
+          "name": "footwear",
+          "instances": 306,
+          "images": 155
+        },
+        "5": {
+          "name": "outer",
+          "instances": 107,
+          "images": 98
+        },
+        "6": {
+          "name": "dress",
+          "instances": 60,
+          "images": 59
+        },
+        "7": {
+          "name": "sunglasses",
+          "instances": 44,
+          "images": 44
+        },
+        "8": {
+          "name": "pants",
+          "instances": 87,
+          "images": 86
+        },
+        "9": {
+          "name": "top",
+          "instances": 147,
+          "images": 138
+        },
+        "10": {
+          "name": "shorts",
+          "instances": 23,
+          "images": 22
+        },
+        "11": {
+          "name": "skirt",
+          "instances": 52,
+          "images": 52
+        },
+        "12": {
+          "name": "headwear",
+          "instances": 14,
+          "images": 14
+        },
+        "13": {
+          "name": "scarf/tie",
+          "instances": 21,
+          "images": 21
+        }
+      }
+    },
+    "test": {
+      "images": 200,
+      "instances": 1016,
+      "categories": {
+        "1": {
+          "name": "bag",
+          "instances": 79,
+          "images": 79
+        },
+        "2": {
+          "name": "belt",
+          "instances": 62,
+          "images": 61
+        },
+        "3": {
+          "name": "boots",
+          "instances": 61,
+          "images": 31
+        },
+        "4": {
+          "name": "footwear",
+          "instances": 292,
+          "images": 148
+        },
+        "5": {
+          "name": "outer",
+          "instances": 88,
+          "images": 85
+        },
+        "6": {
+          "name": "dress",
+          "instances": 60,
+          "images": 56
+        },
+        "7": {
+          "name": "sunglasses",
+          "instances": 29,
+          "images": 29
+        },
+        "8": {
+          "name": "pants",
+          "instances": 84,
+          "images": 84
+        },
+        "9": {
+          "name": "top",
+          "instances": 134,
+          "images": 133
+        },
+        "10": {
+          "name": "shorts",
+          "instances": 24,
+          "images": 24
+        },
+        "11": {
+          "name": "skirt",
+          "instances": 56,
+          "images": 56
+        },
+        "12": {
+          "name": "headwear",
+          "instances": 29,
+          "images": 29
+        },
+        "13": {
+          "name": "scarf/tie",
+          "instances": 18,
+          "images": 18
+        }
+      }
+    }
+  },
+  "leakage_check": "passed",
+  "hash_verification": true
+}

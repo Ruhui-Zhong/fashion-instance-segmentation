@@ -1,0 +1,57 @@
+{
+  "checkpoint_epoch": 12,
+  "selection": "best",
+  "images": [
+    {
+      "image_id": 336016,
+      "file": "best_0336016.png",
+      "metrics": {
+        "image_id": "336016",
+        "mIoU": "0.9348659448780796",
+        "Dice": "0.966012186535606",
+        "boundary_F1": "0.9046557186813193",
+        "gt_instances": "4",
+        "pred_instances": "4",
+        "latency_seconds": "0.07051079999655485"
+      },
+      "gt_instances": 4,
+      "pred_instances": 4,
+      "automatic_tags": [],
+      "note": "Tags are screening hints, not a substitute for visual inspection."
+    },
+    {
+      "image_id": 436366,
+      "file": "best_0436366.png",
+      "metrics": {
+        "image_id": "436366",
+        "mIoU": "0.9329330568537031",
+        "Dice": "0.9653030181730846",
+        "boundary_F1": "0.48257575757575755",
+        "gt_instances": "1",
+        "pred_instances": "1",
+        "latency_seconds": "0.07113019999815151"
+      },
+      "gt_instances": 1,
+      "pred_instances": 1,
+      "automatic_tags": [],
+      "note": "Tags are screening hints, not a substitute for visual inspection."
+    },
+    {
+      "image_id": 482388,
+      "file": "best_0482388.png",
+      "metrics": {
+        "image_id": "482388",
+        "mIoU": "0.9346554209664931",
+        "Dice": "0.9661133024460917",
+        "boundary_F1": "0.8510321954481256",
+        "gt_instances": "4",
+        "pred_instances": "5",
+        "latency_seconds": "0.069990600051824"
+      },
+      "gt_instances": 4,
+      "pred_instances": 5,
+      "automatic_tags": [],
+      "note": "Tags are screening hints, not a substitute for visual inspection."
+    }
+  ]
+}

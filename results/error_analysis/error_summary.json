@@ -1,0 +1,42 @@
+{
+  "protocol": {
+    "score_threshold": 0.5,
+    "mask_iou_threshold": 0.5,
+    "overlap_floor": 0.1,
+    "description": "Heuristic fixed-threshold diagnostics; not a decomposition of COCO AP.",
+    "matching": "Class-aware score-ordered correct matches, duplicates, residual cross-class confusion, then residual overlap."
+  },
+  "evaluation_checkpoint_epoch": 12,
+  "images": 200,
+  "gt_instances": 1016,
+  "pred_instances": 1170,
+  "prediction_status": {
+    "correct": 709,
+    "background": 222,
+    "duplicate": 43,
+    "classification": 70,
+    "localization": 126
+  },
+  "ground_truth_status": {
+    "correct": 709,
+    "poor_overlap": 141,
+    "no_prediction": 96,
+    "wrong_class": 70
+  },
+  "fixed_threshold_instance_recall": 0.6978346456692913,
+  "fixed_threshold_prediction_precision": 0.6059829059829059,
+  "official_coco_mask_metrics": {
+    "AP": 0.45014692097428666,
+    "AP50": 0.6788281833105152,
+    "AP75": 0.5187944132936627,
+    "AP_small": 0.3643009857901541,
+    "AP_medium": 0.4177335550403496,
+    "AP_large": 0.44290828998679505
+  },
+  "support_correlation": {
+    "classes": 13,
+    "spearman_train_support_vs_mask_AP": -0.23076923076923078,
+    "pearson_log_train_support_vs_mask_AP": -0.2756804532240007,
+    "note": "Thirteen-class exploratory correlation only; not causal evidence."
+  }
+}

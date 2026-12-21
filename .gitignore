@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Large raw data and generated artifacts are not committed to GitHub.
+data/raw/
+data/smoke/
+data/processed/images/
+data/processed/download_progress.json
+data/processed/failed_downloads.json
+data/processed/audit/*.png
+runs/
+reports/
+predictions/
+*.pt
+*.pth
+*.zip
+*.tar
+
+# Small manifests, metrics and visual examples may be committed selectively.
+!data/processed/manifest.json
+!data/processed/audit/
