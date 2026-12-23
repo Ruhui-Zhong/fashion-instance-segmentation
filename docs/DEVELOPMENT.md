@@ -32,7 +32,7 @@ fashion-instance-v2/
 ├─ fashion_v2/               # 数据、模型、训练、评价与可视化模块
 ├─ scripts/                  # Windows 一键环境、数据和实验脚本
 ├─ tests/                    # 合成小数据单元测试（不属于正式实验）
-└─ THIRD_PARTY.md            # 数据、代码、模型和许可边界
+└─ docs/                     # 开发、验证与第三方来源说明
 ```
 
 ## 3. 环境配置
@@ -174,7 +174,7 @@ RTX 3050 Laptop 6GB 默认从 batch size 1 开始，CUDA 下自动启用混合�
 
 ### 7.1 V2.2 本地 GUI
 
-双击 `启动GUI.bat`，或运行 `.\.venv\Scripts\python.exe .\gui_app.py`。界面支持选择任意图片、后台加载模型、原图/结果并排显示、实例数值表、置信度与掩码阈值实时调节，以及 PNG/JSON 结果保存。GUI 默认读取上交版 `weights/v21_best.pt`，本地开发时也可回退到 `runs/v21_augmented/best.pt`。操作细节见 `GUI使用说明.md`。
+双击 `启动GUI.bat`，或运行 `.\.venv\Scripts\python.exe .\gui_app.py`。界面支持选择任意图片、后台加载模型、原图/结果并排显示、实例数值表、置信度与掩码阈值实时调节，以及 PNG/JSON 结果保存。GUI 默认读取 `weights/v21_best.pt`，本地开发时也可回退到 `runs/v21_augmented/best.pt`。操作细节见 `GUI使用说明.md`。
 
 ## 8. 结果解释边界
 
@@ -183,17 +183,9 @@ RTX 3050 Laptop 6GB 默认从 batch size 1 开始，CUDA 下自动启用混合�
 3. 测试集只在模型与超参数确定后用于最终评价；若反复根据测试集调参，就应重新保留独立测试数据。
 4. 不同解冻策略若只有单次运行，结论应写“本设置下观察到”，不要夸大为普遍规律。
 5. 域外效果图只能说明定性泛化现象，不能替代留出集定量评价。
-6. 原始图片与标注的许可不同，公开 GitHub 默认不提交原图大包；详见 `THIRD_PARTY.md`。
+6. 原始图片与标注的许可不同，公开 GitHub 默认不提交原图大包；详见 `docs/THIRD_PARTY.md`。
 
-## 9. 源码打包
-
-```powershell
-& $py .\scripts\package_release.py
-```
-
-在项目同级目录生成 `fashion-instance-v2-code.zip`。脚本执行 CRC 完整性检查，只包含源码、文档、固定 manifest 和 JSON/CSV 审计表，不包含虚拟环境、原图、权重或 runs 结果。本机实际验证记录见 `VALIDATION.md`。
-
-## 10. 断点续训与正式结果
+## 9. 断点续训与正式结果
 
 若 partial 已有完整轮次的 `runs/partial/last.pt`，可续训至第 8 轮并自动完成测试与报告：
 
@@ -203,9 +195,9 @@ pwsh -NoProfile -File .\scripts\resume_partial.ps1
 
 脚本会核对历史轮数；已达到 8 轮时跳过训练，不会从头重跑。heads 已完成的结果也不会被该脚本覆盖。
 
-本机两组正式实验均已完成，最佳方案为 partial：独立 200 张测试图上 bbox AP = 0.448640，mask AP = 0.416017。完整口径、分类别结果和失败分析见 `reports/实验结果摘要.md`，原始汇总见 `reports/experiment_comparison.csv`。
+本机两组正式实验均已完成，最佳方案为 partial：独立 200 张测试图上 bbox AP = 0.448640，mask AP = 0.416017。完整口径、分类别结果和失败分析见 `results/实验结果摘要.md`，原始汇总见 `results/v2_comparison.csv`。
 
-## 11. V2.1 优化对照
+## 10. V2.1 优化对照
 
 V2.1 保留 V2 的数据、模型和 partial 解冻策略，只增加多尺度训练（短边 480/512/576）、轻量颜色扰动、16 轮训练及第 10/14 轮学习率衰减。验证与测试输入仍固定为 512，最佳模型仍只按验证集 mask AP 选择。
 
@@ -215,11 +207,11 @@ pwsh -NoProfile -File .\scripts\run_v21.ps1
 pwsh -NoProfile -File .\scripts\run_v21.ps1 -Resume
 ```
 
-默认输出为 `runs/v21_augmented` 和 `reports_v21`，不会覆盖 V2 的 heads、partial 或 reports。默认 train.py 参数保持旧行为；只有脚本显式传入的参数才启用 V2.1 增强。
+默认输出为 `runs/v21_augmented` 和 `reports_v21`，不会覆盖 V2 的 heads、partial 或 reports；已完成的汇总结果另归档在仓库 `results/` 中。默认 train.py 参数保持旧行为；只有脚本显式传入的参数才启用 V2.1 增强。
 
-V2.1 已完成 16 轮正式训练，最佳权重来自第 13 轮。独立测试集 bbox AP = 0.481131，mask AP = 0.450147，辅助语义 mIoU = 0.539029。相比 V2 partial，mask AP 绝对提高 0.034130。详见 `reports_v21/V2.1优化结果摘要.md`。
+V2.1 已完成 16 轮正式训练，最佳权重来自第 13 轮。独立测试集 bbox AP = 0.481131，mask AP = 0.450147，辅助语义 mIoU = 0.539029。相比 V2 partial，mask AP 绝对提高 0.034130。详见 `results/V2.1优化结果摘要.md`。
 
-## 12. 二因素消融实验
+## 11. 二因素消融实验
 
 为区分多尺度与颜色增强的影响，项目提供 2×2 消融：`ab8_base`（均无）、`ab8_scale`、`ab8_color`、`ab8_both`。四组全部重新从相同 COCO 初始化训练 8 轮，使用相同 StepLR、数据划分与随机种子；旧 partial 因曾断点续训，不作为精确消融基线。checkpoint 在学习率推进后保存，保证中断续训不改变调度节点。
 
@@ -229,9 +221,9 @@ pwsh -NoProfile -File .\scripts\run_ablation.ps1
 pwsh -NoProfile -File .\scripts\run_ablation.ps1 -Resume
 ```
 
-结果输出至 `reports_ablation`。除四组逐图指标和训练曲线外，`factorial_effects.csv` 还给出多尺度主效应、颜色主效应与二者交互效应；分析脚本会拒绝学习率序列不一致的结果。
+结果输出至 `reports_ablation`，已完成的汇总结果另归档在仓库 `results/` 中。除四组逐图指标和训练曲线外，`results/factorial_effects.csv` 还给出多尺度主效应、颜色主效应与二者交互效应；分析脚本会拒绝学习率序列不一致的结果。
 
-四组 8 轮消融和 16 轮无增强控制均已完成。共同基线 mask AP = 0.417135，16 轮无增强为 0.435523，V2.1 组合增强为 0.450147。8 轮短周期内多尺度/颜色没有独立收益，长周期下组合增强进一步提高结果。完整结论见 `reports_ablation/消融实验结果摘要.md`。
+四组 8 轮消融和 16 轮无增强控制均已完成。共同基线 mask AP = 0.417135，16 轮无增强为 0.435523，V2.1 组合增强为 0.450147。8 轮短周期内多尺度/颜色没有独立收益，长周期下组合增强进一步提高结果。完整结论见 `results/消融实验结果摘要.md`。
 
 16 轮无增强控制可单独复现或断点续训：
 
@@ -240,7 +232,7 @@ pwsh -NoProfile -File .\scripts\run_long_control.ps1
 pwsh -NoProfile -File .\scripts\run_long_control.ps1 -Resume
 ```
 
-## 13. V2.2 固定阈值错误分析
+## 12. V2.2 固定阈值错误分析
 
 `error_analysis.py` 直接读取最佳 V2.1 模型在200张独立测试图上保存的 COCO 预测和真值，不重新训练、不使用测试集调参。固定置信度0.5、掩码IoU 0.5进行一对一诊断匹配，输出逐预测和逐真值结果、类别混淆、重复检测、背景误检、定位不足、尺寸分组及类别支持关系。该口径用于解释错误，不是 COCO AP 的数学分解。
 
@@ -248,9 +240,9 @@ pwsh -NoProfile -File .\scripts\run_long_control.ps1 -Resume
 pwsh -NoProfile -File .\scripts\run_error_analysis.ps1
 ```
 
-实际结果为：1,016个真值实例中正确匹配709个；1,170个阈值以上预测包括222个背景误检、126个定位/掩码重叠不足、70个分类混淆和43个重复检测。小/中/大实例正式 mask AP 分别为0.364301/0.417734/0.442908。详见 `reports_error_analysis/错误分析报告.md`。
+实际结果为：1,016个真值实例中正确匹配709个；1,170个阈值以上预测包括222个背景误检、126个定位/掩码重叠不足、70个分类混淆和43个重复检测。小/中/大实例正式 mask AP 分别为0.364301/0.417734/0.442908。详见 `results/error_analysis/错误分析报告.md`。
 
-## 14. V2.2 关键方案多随机种子
+## 13. V2.2 关键方案多随机种子
 
 对无增强16轮与组合增强16轮使用42、43、44三个随机种子。已有 seed 42 不重复运行，`run_multiseed.ps1` 只补跑另外四组；每组独立保存并支持 `-Resume`。汇总报告使用样本标准差（n-1），并按相同种子计算增强方案与无增强方案的配对差值。
 
@@ -262,4 +254,4 @@ pwsh -NoProfile -File .\scripts\run_multiseed.ps1 -Resume
 pwsh -NoProfile -File .\scripts\summarize_multiseed.ps1
 ```
 
-六组关键实验均已完成。无增强 mask AP 为 0.437212 ± 0.001883，组合增强为 0.448095 ± 0.002971；组合增强在三个种子上的配对差值分别为 +0.014624、+0.010209、+0.007817，均为正，平均为 +0.010883。bbox AP 平均配对提高 +0.009921。三次重复属于描述性稳定性检查，不声称统计显著性。完整逐次结果见 `reports_multiseed/多随机种子实验报告.md`。
+六组关键实验均已完成。无增强 mask AP 为 0.437212 ± 0.001883，组合增强为 0.448095 ± 0.002971；组合增强在三个种子上的配对差值分别为 +0.014624、+0.010209、+0.007817，均为正，平均为 +0.010883。bbox AP 平均配对提高 +0.009921。三次重复属于描述性稳定性检查，不声称统计显著性。完整逐次结果见 `results/multiseed/多随机种子实验报告.md`。
